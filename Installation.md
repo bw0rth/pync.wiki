@@ -1,0 +1,1 @@
+Download this repo and run the following in the same directory as setup.py
